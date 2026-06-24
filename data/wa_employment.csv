@@ -1,0 +1,337 @@
+quarter,date,industry,employed_thousands,year
+2019-Q1,2019-01-01,Mining,115.1,2019
+2019-Q2,2019-04-01,Mining,115.5,2019
+2019-Q3,2019-07-01,Mining,115.7,2019
+2019-Q4,2019-10-01,Mining,115.8,2019
+2020-Q1,2020-01-01,Mining,115.7,2020
+2020-Q2,2020-04-01,Mining,109.9,2020
+2020-Q3,2020-07-01,Mining,104.7,2020
+2020-Q4,2020-10-01,Mining,107.5,2020
+2021-Q1,2021-01-01,Mining,109.4,2021
+2021-Q2,2021-04-01,Mining,111.2,2021
+2021-Q3,2021-07-01,Mining,111.5,2021
+2021-Q4,2021-10-01,Mining,111.8,2021
+2022-Q1,2022-01-01,Mining,111.5,2022
+2022-Q2,2022-04-01,Mining,112.0,2022
+2022-Q3,2022-07-01,Mining,112.4,2022
+2022-Q4,2022-10-01,Mining,112.8,2022
+2023-Q1,2023-01-01,Mining,112.4,2023
+2023-Q2,2023-04-01,Mining,112.0,2023
+2023-Q3,2023-07-01,Mining,112.0,2023
+2023-Q4,2023-10-01,Mining,112.0,2023
+2024-Q1,2024-01-01,Mining,112.4,2024
+2024-Q2,2024-04-01,Mining,112.6,2024
+2024-Q3,2024-07-01,Mining,113.0,2024
+2024-Q4,2024-10-01,Mining,113.0,2024
+2019-Q1,2019-01-01,Construction,130.3,2019
+2019-Q2,2019-04-01,Construction,130.7,2019
+2019-Q3,2019-07-01,Construction,130.5,2019
+2019-Q4,2019-10-01,Construction,131.6,2019
+2020-Q1,2020-01-01,Construction,132.0,2020
+2020-Q2,2020-04-01,Construction,119.4,2020
+2020-Q3,2020-07-01,Construction,107.2,2020
+2020-Q4,2020-10-01,Construction,112.2,2020
+2021-Q1,2021-01-01,Construction,115.4,2021
+2021-Q2,2021-04-01,Construction,118.8,2021
+2021-Q3,2021-07-01,Construction,119.3,2021
+2021-Q4,2021-10-01,Construction,119.6,2021
+2022-Q1,2022-01-01,Construction,119.5,2022
+2022-Q2,2022-04-01,Construction,119.2,2022
+2022-Q3,2022-07-01,Construction,119.1,2022
+2022-Q4,2022-10-01,Construction,119.8,2022
+2023-Q1,2023-01-01,Construction,119.6,2023
+2023-Q2,2023-04-01,Construction,119.8,2023
+2023-Q3,2023-07-01,Construction,120.2,2023
+2023-Q4,2023-10-01,Construction,119.6,2023
+2024-Q1,2024-01-01,Construction,119.8,2024
+2024-Q2,2024-04-01,Construction,120.6,2024
+2024-Q3,2024-07-01,Construction,119.8,2024
+2024-Q4,2024-10-01,Construction,119.7,2024
+2019-Q1,2019-01-01,Health Care & Social Assistance,155.7,2019
+2019-Q2,2019-04-01,Health Care & Social Assistance,156.1,2019
+2019-Q3,2019-07-01,Health Care & Social Assistance,157.0,2019
+2019-Q4,2019-10-01,Health Care & Social Assistance,157.7,2019
+2020-Q1,2020-01-01,Health Care & Social Assistance,157.9,2020
+2020-Q2,2020-04-01,Health Care & Social Assistance,161.3,2020
+2020-Q3,2020-07-01,Health Care & Social Assistance,164.8,2020
+2020-Q4,2020-10-01,Health Care & Social Assistance,163.4,2020
+2021-Q1,2021-01-01,Health Care & Social Assistance,162.9,2021
+2021-Q2,2021-04-01,Health Care & Social Assistance,162.1,2021
+2021-Q3,2021-07-01,Health Care & Social Assistance,162.8,2021
+2021-Q4,2021-10-01,Health Care & Social Assistance,163.1,2021
+2022-Q1,2022-01-01,Health Care & Social Assistance,164.1,2022
+2022-Q2,2022-04-01,Health Care & Social Assistance,164.6,2022
+2022-Q3,2022-07-01,Health Care & Social Assistance,165.2,2022
+2022-Q4,2022-10-01,Health Care & Social Assistance,165.5,2022
+2023-Q1,2023-01-01,Health Care & Social Assistance,165.9,2023
+2023-Q2,2023-04-01,Health Care & Social Assistance,166.5,2023
+2023-Q3,2023-07-01,Health Care & Social Assistance,167.7,2023
+2023-Q4,2023-10-01,Health Care & Social Assistance,167.8,2023
+2024-Q1,2024-01-01,Health Care & Social Assistance,168.0,2024
+2024-Q2,2024-04-01,Health Care & Social Assistance,168.9,2024
+2024-Q3,2024-07-01,Health Care & Social Assistance,170.1,2024
+2024-Q4,2024-10-01,Health Care & Social Assistance,171.1,2024
+2019-Q1,2019-01-01,Retail Trade,139.3,2019
+2019-Q2,2019-04-01,Retail Trade,138.3,2019
+2019-Q3,2019-07-01,Retail Trade,138.5,2019
+2019-Q4,2019-10-01,Retail Trade,138.3,2019
+2020-Q1,2020-01-01,Retail Trade,137.9,2020
+2020-Q2,2020-04-01,Retail Trade,117.5,2020
+2020-Q3,2020-07-01,Retail Trade,100.2,2020
+2020-Q4,2020-10-01,Retail Trade,107.8,2020
+2021-Q1,2021-01-01,Retail Trade,112.7,2021
+2021-Q2,2021-04-01,Retail Trade,118.0,2021
+2021-Q3,2021-07-01,Retail Trade,118.6,2021
+2021-Q4,2021-10-01,Retail Trade,118.9,2021
+2022-Q1,2022-01-01,Retail Trade,119.1,2022
+2022-Q2,2022-04-01,Retail Trade,119.4,2022
+2022-Q3,2022-07-01,Retail Trade,118.9,2022
+2022-Q4,2022-10-01,Retail Trade,119.4,2022
+2023-Q1,2023-01-01,Retail Trade,119.8,2023
+2023-Q2,2023-04-01,Retail Trade,120.0,2023
+2023-Q3,2023-07-01,Retail Trade,119.4,2023
+2023-Q4,2023-10-01,Retail Trade,119.2,2023
+2024-Q1,2024-01-01,Retail Trade,119.6,2024
+2024-Q2,2024-04-01,Retail Trade,119.0,2024
+2024-Q3,2024-07-01,Retail Trade,119.0,2024
+2024-Q4,2024-10-01,Retail Trade,119.4,2024
+2019-Q1,2019-01-01,Professional Services,109.9,2019
+2019-Q2,2019-04-01,Professional Services,110.8,2019
+2019-Q3,2019-07-01,Professional Services,111.3,2019
+2019-Q4,2019-10-01,Professional Services,111.6,2019
+2020-Q1,2020-01-01,Professional Services,112.0,2020
+2020-Q2,2020-04-01,Professional Services,103.2,2020
+2020-Q3,2020-07-01,Professional Services,95.0,2020
+2020-Q4,2020-10-01,Professional Services,99.2,2020
+2021-Q1,2021-01-01,Professional Services,101.3,2021
+2021-Q2,2021-04-01,Professional Services,103.6,2021
+2021-Q3,2021-07-01,Professional Services,104.3,2021
+2021-Q4,2021-10-01,Professional Services,104.6,2021
+2022-Q1,2022-01-01,Professional Services,104.6,2022
+2022-Q2,2022-04-01,Professional Services,105.2,2022
+2022-Q3,2022-07-01,Professional Services,106.0,2022
+2022-Q4,2022-10-01,Professional Services,106.2,2022
+2023-Q1,2023-01-01,Professional Services,106.1,2023
+2023-Q2,2023-04-01,Professional Services,106.4,2023
+2023-Q3,2023-07-01,Professional Services,106.6,2023
+2023-Q4,2023-10-01,Professional Services,106.8,2023
+2024-Q1,2024-01-01,Professional Services,107.6,2024
+2024-Q2,2024-04-01,Professional Services,107.6,2024
+2024-Q3,2024-07-01,Professional Services,108.3,2024
+2024-Q4,2024-10-01,Professional Services,108.3,2024
+2019-Q1,2019-01-01,Education & Training,100.1,2019
+2019-Q2,2019-04-01,Education & Training,100.5,2019
+2019-Q3,2019-07-01,Education & Training,100.9,2019
+2019-Q4,2019-10-01,Education & Training,101.4,2019
+2020-Q1,2020-01-01,Education & Training,101.7,2020
+2020-Q2,2020-04-01,Education & Training,98.7,2020
+2020-Q3,2020-07-01,Education & Training,95.7,2020
+2020-Q4,2020-10-01,Education & Training,97.3,2020
+2021-Q1,2021-01-01,Education & Training,98.1,2021
+2021-Q2,2021-04-01,Education & Training,99.1,2021
+2021-Q3,2021-07-01,Education & Training,99.4,2021
+2021-Q4,2021-10-01,Education & Training,99.7,2021
+2022-Q1,2022-01-01,Education & Training,100.1,2022
+2022-Q2,2022-04-01,Education & Training,100.4,2022
+2022-Q3,2022-07-01,Education & Training,101.1,2022
+2022-Q4,2022-10-01,Education & Training,101.4,2022
+2023-Q1,2023-01-01,Education & Training,101.6,2023
+2023-Q2,2023-04-01,Education & Training,101.8,2023
+2023-Q3,2023-07-01,Education & Training,102.0,2023
+2023-Q4,2023-10-01,Education & Training,102.5,2023
+2024-Q1,2024-01-01,Education & Training,102.6,2024
+2024-Q2,2024-04-01,Education & Training,103.0,2024
+2024-Q3,2024-07-01,Education & Training,103.6,2024
+2024-Q4,2024-10-01,Education & Training,103.3,2024
+2019-Q1,2019-01-01,Accommodation & Food Services,89.5,2019
+2019-Q2,2019-04-01,Accommodation & Food Services,89.7,2019
+2019-Q3,2019-07-01,Accommodation & Food Services,90.0,2019
+2019-Q4,2019-10-01,Accommodation & Food Services,90.2,2019
+2020-Q1,2020-01-01,Accommodation & Food Services,90.1,2020
+2020-Q2,2020-04-01,Accommodation & Food Services,58.8,2020
+2020-Q3,2020-07-01,Accommodation & Food Services,38.3,2020
+2020-Q4,2020-10-01,Accommodation & Food Services,44.8,2020
+2021-Q1,2021-01-01,Accommodation & Food Services,50.3,2021
+2021-Q2,2021-04-01,Accommodation & Food Services,55.7,2021
+2021-Q3,2021-07-01,Accommodation & Food Services,55.5,2021
+2021-Q4,2021-10-01,Accommodation & Food Services,55.5,2021
+2022-Q1,2022-01-01,Accommodation & Food Services,55.5,2022
+2022-Q2,2022-04-01,Accommodation & Food Services,55.6,2022
+2022-Q3,2022-07-01,Accommodation & Food Services,54.7,2022
+2022-Q4,2022-10-01,Accommodation & Food Services,54.6,2022
+2023-Q1,2023-01-01,Accommodation & Food Services,55.0,2023
+2023-Q2,2023-04-01,Accommodation & Food Services,54.7,2023
+2023-Q3,2023-07-01,Accommodation & Food Services,54.7,2023
+2023-Q4,2023-10-01,Accommodation & Food Services,55.1,2023
+2024-Q1,2024-01-01,Accommodation & Food Services,55.4,2024
+2024-Q2,2024-04-01,Accommodation & Food Services,55.9,2024
+2024-Q3,2024-07-01,Accommodation & Food Services,55.4,2024
+2024-Q4,2024-10-01,Accommodation & Food Services,55.4,2024
+2019-Q1,2019-01-01,Public Administration,75.1,2019
+2019-Q2,2019-04-01,Public Administration,75.3,2019
+2019-Q3,2019-07-01,Public Administration,75.5,2019
+2019-Q4,2019-10-01,Public Administration,75.3,2019
+2020-Q1,2020-01-01,Public Administration,75.5,2020
+2020-Q2,2020-04-01,Public Administration,79.1,2020
+2020-Q3,2020-07-01,Public Administration,83.1,2020
+2020-Q4,2020-10-01,Public Administration,80.8,2020
+2021-Q1,2021-01-01,Public Administration,79.6,2021
+2021-Q2,2021-04-01,Public Administration,78.6,2021
+2021-Q3,2021-07-01,Public Administration,78.7,2021
+2021-Q4,2021-10-01,Public Administration,78.9,2021
+2022-Q1,2022-01-01,Public Administration,79.1,2022
+2022-Q2,2022-04-01,Public Administration,79.3,2022
+2022-Q3,2022-07-01,Public Administration,79.4,2022
+2022-Q4,2022-10-01,Public Administration,79.7,2022
+2023-Q1,2023-01-01,Public Administration,80.0,2023
+2023-Q2,2023-04-01,Public Administration,80.1,2023
+2023-Q3,2023-07-01,Public Administration,80.6,2023
+2023-Q4,2023-10-01,Public Administration,80.6,2023
+2024-Q1,2024-01-01,Public Administration,80.9,2024
+2024-Q2,2024-04-01,Public Administration,80.9,2024
+2024-Q3,2024-07-01,Public Administration,81.1,2024
+2024-Q4,2024-10-01,Public Administration,81.3,2024
+2019-Q1,2019-01-01,Manufacturing,70.0,2019
+2019-Q2,2019-04-01,Manufacturing,70.1,2019
+2019-Q3,2019-07-01,Manufacturing,69.7,2019
+2019-Q4,2019-10-01,Manufacturing,69.3,2019
+2020-Q1,2020-01-01,Manufacturing,69.4,2020
+2020-Q2,2020-04-01,Manufacturing,63.7,2020
+2020-Q3,2020-07-01,Manufacturing,58.4,2020
+2020-Q4,2020-10-01,Manufacturing,60.5,2020
+2021-Q1,2021-01-01,Manufacturing,62.2,2021
+2021-Q2,2021-04-01,Manufacturing,63.8,2021
+2021-Q3,2021-07-01,Manufacturing,64.0,2021
+2021-Q4,2021-10-01,Manufacturing,63.8,2021
+2022-Q1,2022-01-01,Manufacturing,63.7,2022
+2022-Q2,2022-04-01,Manufacturing,63.5,2022
+2022-Q3,2022-07-01,Manufacturing,63.6,2022
+2022-Q4,2022-10-01,Manufacturing,63.8,2022
+2023-Q1,2023-01-01,Manufacturing,63.6,2023
+2023-Q2,2023-04-01,Manufacturing,63.9,2023
+2023-Q3,2023-07-01,Manufacturing,64.0,2023
+2023-Q4,2023-10-01,Manufacturing,63.9,2023
+2024-Q1,2024-01-01,Manufacturing,63.5,2024
+2024-Q2,2024-04-01,Manufacturing,63.7,2024
+2024-Q3,2024-07-01,Manufacturing,63.7,2024
+2024-Q4,2024-10-01,Manufacturing,63.5,2024
+2019-Q1,2019-01-01,Transport & Warehousing,65.2,2019
+2019-Q2,2019-04-01,Transport & Warehousing,65.4,2019
+2019-Q3,2019-07-01,Transport & Warehousing,65.8,2019
+2019-Q4,2019-10-01,Transport & Warehousing,65.7,2019
+2020-Q1,2020-01-01,Transport & Warehousing,66.0,2020
+2020-Q2,2020-04-01,Transport & Warehousing,62.4,2020
+2020-Q3,2020-07-01,Transport & Warehousing,58.9,2020
+2020-Q4,2020-10-01,Transport & Warehousing,60.6,2020
+2021-Q1,2021-01-01,Transport & Warehousing,61.6,2021
+2021-Q2,2021-04-01,Transport & Warehousing,62.9,2021
+2021-Q3,2021-07-01,Transport & Warehousing,63.0,2021
+2021-Q4,2021-10-01,Transport & Warehousing,63.1,2021
+2022-Q1,2022-01-01,Transport & Warehousing,63.5,2022
+2022-Q2,2022-04-01,Transport & Warehousing,63.6,2022
+2022-Q3,2022-07-01,Transport & Warehousing,63.2,2022
+2022-Q4,2022-10-01,Transport & Warehousing,63.3,2022
+2023-Q1,2023-01-01,Transport & Warehousing,63.0,2023
+2023-Q2,2023-04-01,Transport & Warehousing,63.3,2023
+2023-Q3,2023-07-01,Transport & Warehousing,63.5,2023
+2023-Q4,2023-10-01,Transport & Warehousing,63.5,2023
+2024-Q1,2024-01-01,Transport & Warehousing,63.6,2024
+2024-Q2,2024-04-01,Transport & Warehousing,63.8,2024
+2024-Q3,2024-07-01,Transport & Warehousing,64.0,2024
+2024-Q4,2024-10-01,Transport & Warehousing,64.3,2024
+2019-Q1,2019-01-01,Financial Services,55.1,2019
+2019-Q2,2019-04-01,Financial Services,55.2,2019
+2019-Q3,2019-07-01,Financial Services,55.5,2019
+2019-Q4,2019-10-01,Financial Services,55.7,2019
+2020-Q1,2020-01-01,Financial Services,55.7,2020
+2020-Q2,2020-04-01,Financial Services,53.6,2020
+2020-Q3,2020-07-01,Financial Services,51.3,2020
+2020-Q4,2020-10-01,Financial Services,52.2,2020
+2021-Q1,2021-01-01,Financial Services,52.6,2021
+2021-Q2,2021-04-01,Financial Services,53.3,2021
+2021-Q3,2021-07-01,Financial Services,53.3,2021
+2021-Q4,2021-10-01,Financial Services,53.3,2021
+2022-Q1,2022-01-01,Financial Services,53.4,2022
+2022-Q2,2022-04-01,Financial Services,53.4,2022
+2022-Q3,2022-07-01,Financial Services,53.4,2022
+2022-Q4,2022-10-01,Financial Services,53.5,2022
+2023-Q1,2023-01-01,Financial Services,53.8,2023
+2023-Q2,2023-04-01,Financial Services,53.9,2023
+2023-Q3,2023-07-01,Financial Services,54.0,2023
+2023-Q4,2023-10-01,Financial Services,54.2,2023
+2024-Q1,2024-01-01,Financial Services,54.2,2024
+2024-Q2,2024-04-01,Financial Services,54.1,2024
+2024-Q3,2024-07-01,Financial Services,54.1,2024
+2024-Q4,2024-10-01,Financial Services,54.3,2024
+2019-Q1,2019-01-01,IT & Telecommunications,44.9,2019
+2019-Q2,2019-04-01,IT & Telecommunications,45.0,2019
+2019-Q3,2019-07-01,IT & Telecommunications,45.5,2019
+2019-Q4,2019-10-01,IT & Telecommunications,45.8,2019
+2020-Q1,2020-01-01,IT & Telecommunications,46.1,2020
+2020-Q2,2020-04-01,IT & Telecommunications,44.8,2020
+2020-Q3,2020-07-01,IT & Telecommunications,43.5,2020
+2020-Q4,2020-10-01,IT & Telecommunications,43.9,2020
+2021-Q1,2021-01-01,IT & Telecommunications,44.1,2021
+2021-Q2,2021-04-01,IT & Telecommunications,44.3,2021
+2021-Q3,2021-07-01,IT & Telecommunications,44.7,2021
+2021-Q4,2021-10-01,IT & Telecommunications,44.9,2021
+2022-Q1,2022-01-01,IT & Telecommunications,44.9,2022
+2022-Q2,2022-04-01,IT & Telecommunications,45.0,2022
+2022-Q3,2022-07-01,IT & Telecommunications,44.9,2022
+2022-Q4,2022-10-01,IT & Telecommunications,45.2,2022
+2023-Q1,2023-01-01,IT & Telecommunications,45.2,2023
+2023-Q2,2023-04-01,IT & Telecommunications,45.5,2023
+2023-Q3,2023-07-01,IT & Telecommunications,45.3,2023
+2023-Q4,2023-10-01,IT & Telecommunications,45.5,2023
+2024-Q1,2024-01-01,IT & Telecommunications,45.6,2024
+2024-Q2,2024-04-01,IT & Telecommunications,45.5,2024
+2024-Q3,2024-07-01,IT & Telecommunications,45.9,2024
+2024-Q4,2024-10-01,IT & Telecommunications,46.1,2024
+2019-Q1,2019-01-01,Agriculture & Forestry,39.5,2019
+2019-Q2,2019-04-01,Agriculture & Forestry,39.3,2019
+2019-Q3,2019-07-01,Agriculture & Forestry,39.4,2019
+2019-Q4,2019-10-01,Agriculture & Forestry,39.3,2019
+2020-Q1,2020-01-01,Agriculture & Forestry,39.4,2020
+2020-Q2,2020-04-01,Agriculture & Forestry,38.8,2020
+2020-Q3,2020-07-01,Agriculture & Forestry,38.1,2020
+2020-Q4,2020-10-01,Agriculture & Forestry,38.6,2020
+2021-Q1,2021-01-01,Agriculture & Forestry,39.0,2021
+2021-Q2,2021-04-01,Agriculture & Forestry,39.4,2021
+2021-Q3,2021-07-01,Agriculture & Forestry,39.5,2021
+2021-Q4,2021-10-01,Agriculture & Forestry,39.0,2021
+2022-Q1,2022-01-01,Agriculture & Forestry,39.2,2022
+2022-Q2,2022-04-01,Agriculture & Forestry,39.4,2022
+2022-Q3,2022-07-01,Agriculture & Forestry,39.4,2022
+2022-Q4,2022-10-01,Agriculture & Forestry,39.2,2022
+2023-Q1,2023-01-01,Agriculture & Forestry,39.6,2023
+2023-Q2,2023-04-01,Agriculture & Forestry,39.2,2023
+2023-Q3,2023-07-01,Agriculture & Forestry,39.3,2023
+2023-Q4,2023-10-01,Agriculture & Forestry,39.8,2023
+2024-Q1,2024-01-01,Agriculture & Forestry,39.6,2024
+2024-Q2,2024-04-01,Agriculture & Forestry,39.7,2024
+2024-Q3,2024-07-01,Agriculture & Forestry,40.0,2024
+2024-Q4,2024-10-01,Agriculture & Forestry,40.0,2024
+2019-Q1,2019-01-01,Arts & Recreation,30.1,2019
+2019-Q2,2019-04-01,Arts & Recreation,30.4,2019
+2019-Q3,2019-07-01,Arts & Recreation,30.2,2019
+2019-Q4,2019-10-01,Arts & Recreation,30.2,2019
+2020-Q1,2020-01-01,Arts & Recreation,30.3,2020
+2020-Q2,2020-04-01,Arts & Recreation,18.3,2020
+2020-Q3,2020-07-01,Arts & Recreation,12.0,2020
+2020-Q4,2020-10-01,Arts & Recreation,14.4,2020
+2021-Q1,2021-01-01,Arts & Recreation,16.0,2021
+2021-Q2,2021-04-01,Arts & Recreation,17.9,2021
+2021-Q3,2021-07-01,Arts & Recreation,18.0,2021
+2021-Q4,2021-10-01,Arts & Recreation,18.0,2021
+2022-Q1,2022-01-01,Arts & Recreation,17.9,2022
+2022-Q2,2022-04-01,Arts & Recreation,17.8,2022
+2022-Q3,2022-07-01,Arts & Recreation,18.2,2022
+2022-Q4,2022-10-01,Arts & Recreation,18.3,2022
+2023-Q1,2023-01-01,Arts & Recreation,18.4,2023
+2023-Q2,2023-04-01,Arts & Recreation,18.1,2023
+2023-Q3,2023-07-01,Arts & Recreation,18.2,2023
+2023-Q4,2023-10-01,Arts & Recreation,18.3,2023
+2024-Q1,2024-01-01,Arts & Recreation,18.5,2024
+2024-Q2,2024-04-01,Arts & Recreation,18.6,2024
+2024-Q3,2024-07-01,Arts & Recreation,18.6,2024
+2024-Q4,2024-10-01,Arts & Recreation,18.7,2024
